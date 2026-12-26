@@ -1,4 +1,4 @@
-module github.com/ThingsPanel/thingspanel-connector-kit/connectors/wmbus
+module github.com/ThingsPanel/thingspanel-plugin-wmbus
 
 go 1.22
 
